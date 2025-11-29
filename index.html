@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://vitejs.dev/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LexDraft | Contract Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['"Source Serif 4"', 'serif'],
+            },
+            colors: {
+              border: "#E5E7EB",
+              input: "#E5E7EB",
+              ring: "#2563EB",
+              background: "#F9FAFB",
+              foreground: "#111827",
+              primary: {
+                DEFAULT: "#2563EB", // Blue 600
+                hover: "#1D4ED8", // Blue 700
+                foreground: "#FFFFFF",
+              },
+              secondary: {
+                DEFAULT: "#FFFFFF",
+                foreground: "#1F2937",
+              },
+              muted: {
+                DEFAULT: "#F3F4F6",
+                foreground: "#6B7280",
+              },
+              accent: {
+                DEFAULT: "#F9FAFB",
+                foreground: "#111827",
+              },
+              card: {
+                DEFAULT: "#FFFFFF",
+                foreground: "#111827",
+              },
+              destructive: {
+                DEFAULT: "#DC2626",
+                foreground: "#FFFFFF",
+              },
+            },
+            borderRadius: {
+              lg: "16px",
+              md: "12px",
+              sm: "8px",
+            },
+            boxShadow: {
+              sm: "0 1px 2px rgba(0, 0, 0, 0.06)",
+              md: "0 2px 6px rgba(0, 0, 0, 0.08)",
+              lg: "0 4px 12px rgba(0,0,0,0.12)",
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #F9FAFB;
+        color: #111827;
+      }
+      /* Hide scrollbar for clean UI but allow scrolling */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/src/index.tsx"></script>
+</body>
+</html>
